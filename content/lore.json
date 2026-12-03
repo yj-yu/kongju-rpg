@@ -95,5 +95,147 @@
    "t": "대학본부 앞에선 다들 걸음이 조금 빨라져요. 서류는 늘 급하니까요.",
    "en": "Everyone walks a bit faster past the administration building. Paperwork is always urgent."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "새 학기 시작",
+   "en": "New semester",
+   "hint": "웅비학생회관에서 동아리 구경하기",
+   "hintEn": "Browse clubs at Ungbi Student Hall",
+   "rx": "웅비학생회관",
+   "xp": 50,
+   "say": "새 학기라 신민주광장에 동아리 천막이 줄지어 섰어요.",
+   "sayEn": "New semester, and club tents line the plaza."
+  },
+  {
+   "id": "magnolia",
+   "months": [
+    4
+   ],
+   "icon": "🌼",
+   "t": "백목련 피는 철",
+   "en": "Magnolia season",
+   "hint": "대학본부 앞 봄 풍경 보기",
+   "hintEn": "Take in spring outside the administration building",
+   "rx": "대학본부",
+   "xp": 60,
+   "say": "학교 꽃이 백목련이라 그런지 봄엔 하얀 꽃만 보면 반가워요.",
+   "sayEn": "The school flower is the white magnolia, so in spring any white bloom feels like a friend."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "중앙도서관에서 두 시간 버티기",
+   "hintEn": "Last two hours at the Central Library",
+   "rx": "중앙도서관",
+   "xp": 60,
+   "say": "중간고사 기간엔 도서관 가는 언덕이 유난히 길게 느껴져요.",
+   "sayEn": "During midterms the hill to the library feels extra long."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "제1학생회관 앞 무대 구경",
+   "hintEn": "Catch the stage by Student Hall 1",
+   "rx": "제1학생회관",
+   "xp": 60,
+   "say": "축제 주간에는 금강 건너편까지 노래가 들릴 것 같아요.",
+   "sayEn": "During festival week the music might reach across the Geumgang."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "사범대학 빈 강의실에서 정리하기",
+   "hintEn": "Review in an empty room at the College of Education",
+   "rx": "^사범대학$",
+   "xp": 60,
+   "say": "기말 끝나면 공산성 한 바퀴 걷는 게 제 보상이에요.",
+   "sayEn": "My reward after finals is a lap around Gongsanseong."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "생활관 들러 남은 친구 만나기",
+   "hintEn": "Visit friends who stayed in the dorms",
+   "kind": "dorm",
+   "xp": 50,
+   "say": "방학에도 임용 스터디 하는 사람들은 매일 아침 같은 시간에 나와요.",
+   "sayEn": "Even on break the teacher-exam study groups show up at the same time every morning."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "교양관에서 첫 수업 듣기",
+   "hintEn": "Sit in on a first class at Gyoyang Hall",
+   "rx": "교양관",
+   "xp": 50,
+   "say": "2학기 첫 주는 시간표 바꿔 달라는 부탁이 제일 많이 오가요.",
+   "sayEn": "First week of fall, everyone's trading favors to swap class times."
+  },
+  {
+   "id": "ginkgo",
+   "months": [
+    11
+   ],
+   "icon": "🍂",
+   "t": "은행잎 노란 철",
+   "en": "Golden ginkgo season",
+   "hint": "공주대학교 박물관까지 가을 산책",
+   "hintEn": "Take an autumn walk to the university museum",
+   "rx": "박물관",
+   "xp": 60,
+   "say": "학교 나무가 은행나무라 이맘때 길이 온통 노래요.",
+   "sayEn": "The school tree is the ginkgo, so the paths turn all yellow about now."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "문화체육관 앞 졸업식 풍경 보기",
+   "hintEn": "See the graduation scene at the Culture and Sports Hall",
+   "rx": "문화체육관",
+   "xp": 50,
+   "say": "겨울 금강은 아침마다 물안개가 피어서 다리 건너기가 조금 신비로워요.",
+   "sayEn": "The winter river steams every morning, so crossing the bridge feels a bit magical."
+  }
  ]
 }
