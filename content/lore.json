@@ -146,11 +146,11 @@
   {
    "id": "fest",
    "months": [
-    5
+    6
    ],
    "icon": "🎉",
-   "t": "축제 주간",
-   "en": "Festival week",
+   "t": "대동제",
+   "en": "Daedongje festival",
    "hint": "제1학생회관 앞 무대 구경",
    "hintEn": "Catch the stage by Student Hall 1",
    "rx": "제1학생회관",

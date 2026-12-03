@@ -18,3 +18,4 @@
 | --- | --- |
 | 1992년 예산농업전문대학 통합, 사범대학 부설 중고등학교 | 한국민족문화대백과사전 「공주대학교」 https://encykorea.aks.ac.kr/Article/E0004462 |
 | 개교 때 공주여자사범학교와 건물 함께 씀, 처음 학과 국어, 수학, 가정 | 한국어 위키백과 「국립공주대학교」 https://ko.wikipedia.org/wiki/국립공주대학교 |
+| 2025년 대동제(6월 4~5일), 게임 속 이달의 행사 | https://www.kongju.ac.kr/bbs/KNU/2113/410073/artclView.do |
