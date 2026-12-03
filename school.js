@@ -127,6 +127,56 @@ window.SCHOOL = {
    "rx": "생활관|은행사|홍익사|해오름집",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "labs",
+   "t": [
+    "연구동 4곳 들여다보기",
+    "Peek into 4 research buildings"
+   ],
+   "kind": "lab",
+   "goal": 4,
+   "xp": 120
+  },
+  {
+   "id": "clubs",
+   "t": [
+    "동아리방과 체육 시설 4곳",
+    "4 club rooms and sports spots"
+   ],
+   "kind": "club",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "dorms",
+   "t": [
+    "기숙사 4곳 산책",
+    "Stroll past 4 dorms"
+   ],
+   "kind": "dorm",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "libs",
+   "t": [
+    "도서관 2곳 모두 들르기",
+    "Stop by all 2 libraries"
+   ],
+   "kind": "library",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "qengr",
+   "t": [
+    "공학 계열 건물 3곳",
+    "3 engineering buildings"
+   ],
+   "rx": "공학|공대|IT|정보|전자|기계|컴퓨터",
+   "goal": 3,
+   "xp": 75
   }
  ],
  "testBuilding": "중앙도서관",
