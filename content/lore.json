@@ -1,0 +1,99 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "금강 건너면 공산성이에요. 산책하다 보면 백제 시대에 들어온 기분이에요.",
+   "en": "Cross the Geumgang River and you're at Gongsanseong. Walking there feels like entering the Baekje era."
+  },
+  {
+   "t": "마스코트가 곰이에요. 이름은 크눙이고 공모전으로 지었대요.",
+   "en": "Our mascot is a bear named Keunung. The name came from a contest."
+  },
+  {
+   "t": "공주 옛 이름 웅진이 곰나루래요. 마스코트가 곰인 게 이해가 가요.",
+   "en": "Gongju's old name, Ungjin, means bear ferry. Makes sense the mascot's a bear."
+  },
+  {
+   "t": "송산리 고분군이 가까워요. 세계유산이 동네에 있는 셈이죠.",
+   "en": "The Songsan-ri tombs are close by. A World Heritage site in the neighborhood."
+  },
+  {
+   "t": "사범대학에서 시작한 학교라 선생님 꿈꾸는 친구가 많아요.",
+   "en": "The school began as a teachers college, so lots of friends dream of teaching."
+  },
+  {
+   "t": "처음 문 열 때 학과가 국어, 수학, 가정 셋뿐이었대요.",
+   "en": "When it opened, there were only three departments: Korean, math, and home economics."
+  },
+  {
+   "t": "예산, 천안에도 캠퍼스가 있어서 친구들이 여기저기 흩어져 있어요.",
+   "en": "There are campuses in Yesan and Cheonan too, so my friends are scattered around."
+  },
+  {
+   "t": "학교 꽃이 백목련이래요. 봄에 피면 새 학기가 실감 나요.",
+   "en": "The school flower is the white magnolia. When it blooms, the new semester feels real."
+  },
+  {
+   "t": "학교 나무가 은행나무래요. 가을 냄새는 조금 참아야 해요.",
+   "en": "The school tree is the ginkgo. You have to put up with the autumn smell a little."
+  },
+  {
+   "t": "저녁에 금강 바람 맞으며 걸으면 과제 생각이 잠깐 사라져요.",
+   "en": "Walking in the Geumgang breeze in the evening makes assignments fade for a while."
+  },
+  {
+   "t": "백제문화연구소가 있는 학교라 역사 공부는 현장이 바로 옆이에요.",
+   "en": "With a Baekje Culture Institute here, history class has its field site next door."
+  },
+  {
+   "t": "임용 시험 철이 오면 캠퍼스가 한층 조용해지는 것 같아요.",
+   "en": "When teacher exam season comes, campus seems to get quieter."
+  },
+  {
+   "t": "1948년에 공주사범대학으로 시작했대요. 처음엔 건물도 남의 학교 걸 같이 썼대요.",
+   "en": "It started in 1948 as Gongju Teachers College, even sharing another school's building at first."
+  }
+ ],
+ "near": [
+  {
+   "rx": "중앙도서관",
+   "t": "중앙도서관 열람실은 임용 준비하는 사람들 덕에 늘 진지해요.",
+   "en": "The Central Library reading rooms are always serious, thanks to everyone prepping for teacher exams."
+  },
+  {
+   "rx": "박물관",
+   "t": "박물관에 가면 백제가 교과서 밖으로 나온 느낌이에요.",
+   "en": "At the museum, Baekje feels like it stepped out of the textbook."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관 앞에서 동기 만나면 꼭 밥 얘기로 시작해요.",
+   "en": "When I bump into classmates by the Student Center, we always start with food."
+  },
+  {
+   "rx": "드림하우스|비전하우스|한림사|은행사|홍익사",
+   "t": "생활관 창밖으로 별이 잘 보이는 밤이 있어요. 그런 날은 일찍 자기 아까워요.",
+   "en": "Some nights you can see the stars from the dorm window. Too nice to sleep early."
+  },
+  {
+   "rx": "사범대학",
+   "t": "사범대학 앞을 지나면 모의 수업 연습하는 목소리가 들려요.",
+   "en": "Past the College of Education you hear people practicing mock lessons."
+  },
+  {
+   "rx": "신민주광장",
+   "t": "광장에 사람들이 모이면 행사 날인 거예요.",
+   "en": "When people gather in the plaza, it means there's an event."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관에서 땀 흘리고 나면 금강 바람이 더 시원해요.",
+   "en": "After working out in the gym, the river breeze feels even cooler."
+  },
+  {
+   "rx": "대학본부",
+   "t": "대학본부 앞에선 다들 걸음이 조금 빨라져요. 서류는 늘 급하니까요.",
+   "en": "Everyone walks a bit faster past the administration building. Paperwork is always urgent."
+  }
+ ]
+}
