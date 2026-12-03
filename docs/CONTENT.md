@@ -8,3 +8,6 @@
 | 공산성, 송산리 고분군(백제역사유적지구 세계유산), 웅진=곰나루 전설 | 공주시, 문화재청 공개 안내, 위키백과 「공주시」 |
 | 건물, 길, 곰 동상, 천문대, 정문 버스 정류장 | OpenStreetMap (© OpenStreetMap contributors, ODbL), 캠퍼스 경계 way 354075209 |
 | 고도 | AWS Terrain Tiles(Terrarium) |
+| 1990년 3월 공주대학, 2023-11-16 국립공주대학교, 2005년 천안공업대학 통합, 2009년 9월 영상보건대학 신관 이전, 백제문화연구소 | 한국민족문화대백과사전 「공주대학교」 https://encykorea.aks.ac.kr/Article/E0004462 |
+| 상징 은행나무, 백목련, 건학이념 | 한국어 위키백과 「공주대학교」 https://ko.wikipedia.org/wiki/공주대학교 |
+| 마스코트 곰 크눙이(공모전 이름) | 대학저널 2025-09-17 https://dhnews.co.kr/news/view/1065598243373116 |
