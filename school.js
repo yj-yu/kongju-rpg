@@ -275,3 +275,6 @@ window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "arch", "at": [-240, -120], "name": ["공주대학교 정문", "KNU Main Gate"], "plate": ["국립공주대학교", "KONGJU NATIONAL UNIVERSITY"], "about": ["공주대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "KNU Main Gate. Plenty of people pass under the school sign every day."]},
  {"id": "bear", "kind": "animal", "at": [-231, -148.1], "name": ["곰 동상", "Bear Statue"], "about": ["공주의 곰나루 전설과 상징물 크눙이를 떠올리게 하는 곰 동상이에요.", "A bear statue that recalls Gongju's Gomnaru legend and the mascot Kneungi."], "animal": {"kind": "bear"}, "bronze": "#6b5233", "size": 2.8}
 ];
+
+/* 교내 셔틀 이름(vehicles.js). 정류장은 위 shuttleStops(게임용으로 정한 자리)를 그대로 쓴다 */
+window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"] }, window.SCHOOL.shuttle || {});
