@@ -52,6 +52,22 @@
   {
    "t": "1948년에 공주사범대학으로 시작했대요. 처음엔 건물도 남의 학교 걸 같이 썼대요.",
    "en": "It started in 1948 as Gongju Teachers College, even sharing another school's building at first."
+  },
+  {
+   "t": "가을엔 공주 알밤 축제 소식이 들려요. 군밤 냄새 생각에 벌써 배고파요.",
+   "en": "In autumn word of Gongju's chestnut festival goes around. Just thinking of roasted chestnuts makes me hungry."
+  },
+  {
+   "t": "백제문화제 기간엔 금강에 등불이 떠서 밤 산책이 특별해져요.",
+   "en": "During the Baekje Cultural Festival, lanterns float on the Geumgang and night walks feel special."
+  },
+  {
+   "t": "종합버스터미널이 가까워서 주말 귀가 버스표 끊기는 편해요.",
+   "en": "The bus terminal is close, so buying weekend tickets home is easy."
+  },
+  {
+   "t": "임용 합격 소식 붙는 날엔 선배들 이름 대신 박수 소리가 먼저 퍼져요.",
+   "en": "On the day appointment exam results come out, applause spreads before any names do."
   }
  ],
  "near": [
@@ -94,6 +110,61 @@
    "rx": "대학본부",
    "t": "대학본부 앞에선 다들 걸음이 조금 빨라져요. 서류는 늘 급하니까요.",
    "en": "Everyone walks a bit faster past the administration building. Paperwork is always urgent."
+  },
+  {
+   "rx": "공주학연구소",
+   "t": "공주학연구소 앞을 지나면 우리 동네도 연구 주제가 된다는 게 신기해요.",
+   "en": "Walking past the Gongju Studies Institute, it's funny to think our town is a research topic."
+  },
+  {
+   "rx": "천문대",
+   "t": "천문대 돔이 열리는 밤엔 금강 위로 별이 쏟아질 것 같아요.",
+   "en": "On nights the observatory dome opens, it feels like stars could spill over the Geumgang."
+  },
+  {
+   "rx": "무용관",
+   "t": "무용관 창문 너머로 박자 세는 소리가 들려요. 하나, 둘, 셋, 넷.",
+   "en": "Through the dance hall windows you hear someone counting. One, two, three, four."
+  },
+  {
+   "rx": "음악관",
+   "t": "음악관 앞 벤치에 앉으면 누군가의 연습곡이 무료 배경음악이 돼요.",
+   "en": "Sit on the bench by the music building and someone's practice piece becomes free background music."
+  },
+  {
+   "rx": "생활미술관",
+   "t": "생활미술관 앞엔 과제로 만든 의자인지 진짜 의자인지 헷갈리는 게 놓여 있어요.",
+   "en": "Outside the applied art building, you can't tell if that chair is homework or furniture."
+  },
+  {
+   "rx": "자연과학관|제1과학교육관|제2과학교육관",
+   "t": "과학교육관 실험실에선 내일 가르칠 실험을 오늘 미리 해 보는 소리가 들려요.",
+   "en": "In the science education labs, people rehearse today the experiments they'll teach tomorrow."
+  },
+  {
+   "rx": "곰 동상",
+   "t": "곰 동상 앞에서 사진 찍으면 크눙이가 응원해 주는 기분이에요.",
+   "en": "Take a photo with the bear statue and it feels like Knung is cheering you on."
+  },
+  {
+   "rx": "웅비학생회관|제1학생회관|제2학생회관",
+   "t": "학생회관 게시판엔 동아리 모집 종이가 세 겹으로 붙어 있어요.",
+   "en": "The student union board has club flyers stacked three layers deep."
+  },
+  {
+   "rx": "학생식당|학생생활관식당",
+   "t": "학식 줄에서 앞사람 식판 보고 메뉴를 미리 알아내는 게 요령이에요.",
+   "en": "The trick in the cafeteria line is peeking at the tray ahead to learn the menu."
+  },
+  {
+   "rx": "문화체육관",
+   "t": "문화체육관에서 행사 있는 날엔 주차장부터 꽉 차요.",
+   "en": "On event days at the culture and sports hall, the parking lot fills first."
+  },
+  {
+   "rx": "금강신관공원",
+   "t": "금강신관공원 강바람 맞으며 걷다 보면 시험 범위가 조금 줄어든 것 같아요.",
+   "en": "Walk in the riverside park by the Geumgang and the exam scope seems a bit smaller."
   }
  ],
  "seasons": [
