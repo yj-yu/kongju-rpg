@@ -155,8 +155,8 @@
    "hintEn": "Catch the stage by Student Hall 1",
    "rx": "제1학생회관",
    "xp": 60,
-   "say": "축제 주간에는 금강 건너편까지 노래가 들릴 것 같아요.",
-   "sayEn": "During festival week the music might reach across the Geumgang."
+   "say": "초여름 대동제라 신민주광장에 부스가 빼곡해요. 노랫소리가 금강 건너까지 갈 것 같아요.",
+   "sayEn": "It's the early-summer Daedongje, and booths pack New Democracy Plaza. The music sounds like it could cross the Geumgang."
   },
   {
    "id": "final",
@@ -237,5 +237,70 @@
    "say": "겨울 금강은 아침마다 물안개가 피어서 다리 건너기가 조금 신비로워요.",
    "sayEn": "The winter river steams every morning, so crossing the bridge feels a bit magical."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "시험 전에 곰 동상을 쓰다듬으면 오늘은 효과가 있다.",
+    "en": "Pat the bear statue before your exam. Today it works."
+   },
+   {
+    "t": "금강 둑을 걷다 보면 물안개 너머로 공산성 성곽이 보인다.",
+    "en": "Walking the Geumgang embankment, you see the Gongsanseong walls through the river mist."
+   },
+   {
+    "t": "은행잎 밟는 소리처럼 오늘 일이 바스락 가볍게 풀린다.",
+    "en": "Like the crunch of ginkgo leaves underfoot, today's tasks come apart lightly."
+   },
+   {
+    "t": "임용 스터디에서 오늘 낸 문제를 모두 맞힌다.",
+    "en": "You get every question right at today's teacher exam study group."
+   },
+   {
+    "t": "천문대 위 하늘이 맑다. 저녁 약속은 별 보는 걸로.",
+    "en": "Clear skies over the observatory. Make tonight's plan a stargazing one."
+   },
+   {
+    "t": "공주 알밤 빵 하나가 오후 수업을 버티게 해 준다.",
+    "en": "One Gongju chestnut bread gets you through the afternoon lecture."
+   }
+  ],
+  "items": [
+   {
+    "i": "🐻",
+    "n": "크눙이 인형",
+    "en": {
+     "n": "Knungi bear plush"
+    }
+   },
+   {
+    "i": "🌰",
+    "n": "공주 알밤",
+    "en": {
+     "n": "Gongju chestnut"
+    }
+   },
+   {
+    "i": "🍂",
+    "n": "노란 은행잎",
+    "en": {
+     "n": "Golden ginkgo leaf"
+    }
+   },
+   {
+    "i": "🤍",
+    "n": "백목련 꽃잎",
+    "en": {
+     "n": "White magnolia petal"
+    }
+   },
+   {
+    "i": "⭐",
+    "n": "별자리 카드",
+    "en": {
+     "n": "Star chart card"
+    }
+   }
+  ]
+ }
 }

@@ -245,8 +245,10 @@
    },
    "en": {
     "n": "Keunungi plush",
-    "d": "A plush of the bear mascot Keunungi. Its name came from a contest, and the plush's size and expression were picked by a survey of students and staff."
-   }
+    "d": "A plush of the bear mascot Keunungi. Its name came from a contest, and the plush's size and expression were picked by a survey of students and staff.",
+    "h": "By the statue people pat the night before exams"
+   },
+   "h": "시험 전날 사람들이 쓰다듬는 동상 곁"
   },
   {
    "id": "riverstone",
@@ -261,8 +263,10 @@
    },
    "en": {
     "n": "Geumgang pebble",
-    "d": "A round stone from the river of the Bear Ferry legend."
-   }
+    "d": "A round stone from the river of the Bear Ferry legend.",
+    "h": "On the bank of the river in the bear legend"
+   },
+   "h": "곰 전설이 흐르는 강가"
   },
   {
    "id": "roofile",
@@ -274,8 +278,10 @@
    },
    "en": {
     "n": "Baekje roof tile replica",
-    "d": "A lotus pattern Baekje roof tile replica, the kind you'd find at a museum shop."
-   }
+    "d": "A lotus pattern Baekje roof tile replica, the kind you'd find at a museum shop.",
+    "h": "The school exhibit hall where Baekje relics rest"
+   },
+   "h": "백제 유물이 잠든 학교 전시관"
   },
   {
    "id": "stonebear",
@@ -287,8 +293,10 @@
    },
    "en": {
     "n": "Stone bear postcard",
-    "d": "A postcard of the stone bear at the riverside bear shrine, modeled on an ancient Baekje bear figure."
-   }
+    "d": "A postcard of the stone bear at the riverside bear shrine, modeled on an ancient Baekje bear figure.",
+    "h": "The education and culture building bearing Baekje's name"
+   },
+   "h": "백제 이름을 단 교육 문화 건물"
   },
   {
    "id": "ginkgoleaf",
@@ -300,8 +308,10 @@
    },
    "en": {
     "n": "Yellow ginkgo leaf",
-    "d": "A leaf from the school tree. Take the leaf, leave the smelly nuts."
-   }
+    "d": "A leaf from the school tree. Take the leaf, leave the smelly nuts.",
+    "h": "A golden tree in front of the main office building"
+   },
+   "h": "학교 일을 맡은 큰 건물 앞 노란 나무"
   },
   {
    "id": "magnolia",
@@ -313,8 +323,10 @@
    },
    "en": {
     "n": "White magnolia petal",
-    "d": "A petal of the school flower. By the time they fall, spring semester is in full swing."
-   }
+    "d": "A petal of the school flower. By the time they fall, spring semester is in full swing.",
+    "h": "Beside the building of those who dream of teaching"
+   },
+   "h": "선생님 꿈꾸는 사람들의 건물 곁"
   },
   {
    "id": "chalk",
@@ -326,8 +338,10 @@
    },
    "en": {
     "n": "Mock lesson chalk",
-    "d": "Chalk left over from teaching practice. Half worn down."
-   }
+    "d": "Chalk left over from teaching practice. Half worn down.",
+    "h": "Near the building where education resources gather"
+   },
+   "h": "교육 정보가 모이는 건물 근처"
   },
   {
    "id": "starmap",
@@ -340,8 +354,10 @@
    },
    "en": {
     "n": "Constellation card",
-    "d": "A star chart card, the kind you'd get at the observatory on a clear night."
-   }
+    "d": "A star chart card, the kind you'd get at the observatory on a clear night.",
+    "h": "Under the dome that peers into the night sky"
+   },
+   "h": "밤하늘을 들여다보는 둥근 지붕"
   },
   {
    "id": "baton",
@@ -353,8 +369,10 @@
    },
    "en": {
     "n": "Sports day baton",
-    "d": "Nobody counted how many laps were run, but the baton made it to the finish."
-   }
+    "d": "Nobody counted how many laps were run, but the baton made it to the finish.",
+    "h": "The big field with a track painted on it"
+   },
+   "h": "트랙이 그려진 넓은 마당"
   },
   {
    "id": "festivalband",
@@ -366,8 +384,10 @@
    },
    "en": {
     "n": "Festival wristband",
-    "d": "A wristband from the early summer festival. The mark is still on your wrist."
-   }
+    "d": "A wristband from the early summer festival. The mark is still on your wrist.",
+    "h": "The plaza that carries the word democracy in its name"
+   },
+   "h": "민주라는 이름을 단 광장"
   },
   {
    "id": "blanket",
@@ -379,8 +399,10 @@
    },
    "en": {
     "n": "Stargazing blanket",
-    "d": "Left by someone who fell asleep watching stars from a dorm window."
-   }
+    "d": "Left by someone who fell asleep watching stars from a dorm window.",
+    "h": "The dormitory named after dreams"
+   },
+   "h": "꿈이라는 이름을 단 생활관"
   }
  ],
  "folks": [
@@ -409,8 +431,16 @@
      "Gongju's old name, Ungjin, means Bear Ferry. There's a reason the mascot is a bear.",
      "Even Knungi's plush size and expression were picked by survey. I wish I'd voted.",
      "If you want the Bear Ferry legend, follow it to the Geumgang riverbank."
+    ],
+    "after": [
+     "Saw the museum too? Every time I hear the Gomnaru story I end up on the bear's side.",
+     "I'll tell you my exam result next time. If I pass, it's thanks to the bear. If not, that's on me."
     ]
-   }
+   },
+   "after": [
+    "박물관까지 다 봤어요? 곰나루 이야기는 볼 때마다 곰 편을 들게 돼요.",
+    "시험 결과는 다음에 알려 드릴게요. 붙으면 곰 덕, 떨어지면 제 탓이에요."
+   ]
   },
   {
    "id": "examprep",
@@ -435,8 +465,16 @@
      "When the school opened, there were only three departments: Korean, math and home economics. It even shared a building with another school.",
      "Now there are two science education buildings alone. That's what starting as a teachers' college does.",
      "Take a lap around the education buildings to clear your head. I'll go later too."
+    ],
+    "after": [
+     "Made it to the main office? Seventy-some years of training teachers lie along that path.",
+     "If I pass, I'm coming back here on my first day of teaching for a photo. I promised myself."
     ]
-   }
+   },
+   "after": [
+    "대학본부까지 갔다 왔어? 선생님 길러 낸 학교 70년 넘는 세월이 그 길에 다 있어.",
+    "나 붙으면 첫 수업 날 여기 다시 와서 사진 찍을 거야. 약속했어."
+   ]
   },
   {
    "id": "riverwalker",
@@ -516,8 +554,16 @@
      "White magnolias in spring, ginkgo leaves in fall. Trees paint the campus by day, stars take over at night.",
      "Walk the day course from the main gate to here. A day that ends in stars is a good day.",
      "I dropped a constellation card. If you find it, it's yours."
+    ],
+    "after": [
+     "If you came all the way from the main gate, today counts as a win. It ended with stars.",
+     "Come back in autumn. Some nights the stars pour down over a path covered in ginkgo leaves."
     ]
-   }
+   },
+   "after": [
+    "정문에서 여기까지 왔으면 오늘 하루는 성공이야. 끝이 별이잖아.",
+    "가을에 다시 와. 은행잎 진 길 위로 별이 쏟아지는 날이 있어."
+   ]
   }
  ]
 }
