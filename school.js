@@ -280,3 +280,5 @@ window.SCHOOL.landmarks = [
 window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["알밤 막걸리빵", "Chestnut rice bread", "🌰", 1.2, 80], ["국밥", "Rice soup", "🍲", 1.13, 180]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 외벽 재료를 적은 공개 자료는 찾지 못함. 생활관 동(은행사, 홍익사, 한림사, 해오름집, 비전하우스, 드림하우스)만 기숙사로 맞추고 섞기는 80년대 국립대 캠퍼스 기본값에 가깝게 둠
+window.SCHOOL.facades = { mix: { brick: .45, ribbon: .4, stone: .1, glass: .05 }, names: [["한림사|비전하우스|드림하우스|은행사|홍익사|해오름집", "dorm"]] };
