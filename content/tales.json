@@ -1,0 +1,386 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "gomnaru",
+   "icon": "🐻",
+   "n": "곰나루 전설을 찾아서",
+   "intro": "공주의 옛 이름 웅진은 곰나루라는 뜻이다. 학교 마스코트가 곰인 데는 이유가 있다. 교정의 곰 동상에서 출발해 금강과 백제의 흔적까지 따라가 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "spot": "bear",
+      "poi": "^곰 동상$"
+     },
+     "n": "곰 동상",
+     "t": "곰의 고장답게 교정에도 곰이 산다. 시험 전날이면 괜히 한 번 쓰다듬고 가는 사람이 있다. 효과는 각자 판단하자.",
+     "en": {
+      "n": "Bear Statue",
+      "t": "This is bear country, so a bear lives on campus too. Some people give it a pat the night before an exam. Results may vary."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -400,
+       515
+      ]
+     },
+     "n": "금강",
+     "t": "전설 속 암곰은 나무꾼을 동굴에 붙잡아 두고 아이 둘을 낳았다. 나무꾼이 금강을 건너 달아나자, 곰은 강가에서 부르다 아이들과 함께 물에 몸을 던졌다고 한다. 캠퍼스 북쪽 강둑에 서면 강물이 조금 다르게 보인다.",
+     "en": {
+      "n": "Geumgang River",
+      "t": "In the legend, a she-bear kept a woodcutter in her cave and had two children with him. When he fled across the Geumgang, she called to him from the bank and then threw herself into the river with the children. From the riverbank north of campus, the water looks a little different now."
+     }
+    },
+    {
+     "at": {
+      "near": "^백제교육문화관$"
+     },
+     "n": "백제교육문화관",
+     "t": "강 건너 공산성과 송산리 고분군은 백제 웅진 시절의 유적으로 세계유산에 올라 있다. 이 학교에서 백제는 교과서보다 가까운 이웃이다.",
+     "en": {
+      "n": "Baekje Education and Culture Center",
+      "t": "Across the river, Gongsanseong Fortress and the Songsan-ri tombs date from Baekje's Ungjin period and are World Heritage sites. Here, Baekje is a closer neighbor than any textbook."
+     }
+    },
+    {
+     "at": {
+      "near": "^공주대학교 박물관$"
+     },
+     "n": "대학 박물관",
+     "t": "백제의 옛 도읍에 있는 학교답게 백제문화연구소도 있다. 박물관에 들어서면 백제가 교과서 밖으로 걸어 나온 느낌이다.",
+     "en": {
+      "n": "University Museum",
+      "t": "Being in Baekje's old capital, the school also runs a Baekje culture research institute. Step into the museum and Baekje seems to walk right out of the textbook."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "공주의 옛 이름 웅진은 무슨 뜻일까요?",
+    "o": [
+     "곰나루",
+     "큰 강",
+     "백제의 문"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What does Ungjin, Gongju's old name, mean?",
+     "o": [
+      "Bear Ferry",
+      "Great River",
+      "Gate of Baekje"
+     ]
+    }
+   },
+   "en": {
+    "n": "In Search of the Bear Ferry Legend",
+    "intro": "Ungjin, Gongju's old name, means Bear Ferry. There's a reason the school mascot is a bear. Start at the bear statue on campus and follow the trail to the Geumgang and traces of Baekje."
+   }
+  },
+  {
+   "id": "teachers",
+   "icon": "🍎",
+   "n": "선생님을 키운 학교",
+   "intro": "1948년 공주사범대학으로 문을 열었을 때 학과는 국어, 수학, 가정 셋뿐이었고 건물도 남의 학교와 나눠 썼다. 지금도 캠퍼스에 사범대학 건물이 여럿인 까닭을 따라 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^사범대학관,대학원$",
+      "any": [
+       {
+        "near": "^사범대학$"
+       }
+      ]
+     },
+     "n": "사범대학관",
+     "t": "처음엔 건물이 없어 공주여자사범학교와 같은 건물을 썼다. 지금은 앞을 지나면 모의 수업 연습하는 목소리가 들린다.",
+     "en": {
+      "n": "College of Education",
+      "t": "At first there was no building of its own, so classes shared one with a women's teachers school. Today, walk past and you'll hear people rehearsing mock lessons."
+     }
+    },
+    {
+     "at": {
+      "near": "^제1과학교육관$"
+     },
+     "n": "과학교육관",
+     "t": "과학 선생님을 길러 내는 건물이 제1, 제2로 둘이나 있다. 사범대학에서 시작한 학교라는 흔적이 건물 이름에 남았다.",
+     "en": {
+      "n": "Science Education Hall",
+      "t": "There are two buildings just for training science teachers, numbers 1 and 2. The building names still show a school that began as a teachers college."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "임용 시험 철이면 열람실이 한층 조용하고 진지해진다. 선생님이 되려는 사람들이 쌓아 온 공부가 이 학교의 오랜 전통이다.",
+     "en": {
+      "n": "Central Library",
+      "t": "When the teacher certification exam season comes, the reading rooms grow even quieter and more serious. Generations of would-be teachers studying here is this school's oldest tradition."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "1990년 3월 공주대학, 1991년 종합대학, 2023년 11월에는 이름 앞에 국립이 붙었다. 학교 이름표가 바뀔 때마다 서류는 이 건물을 지나갔다.",
+     "en": {
+      "n": "Administration Building",
+      "t": "Kongju University in March 1990, a full university in 1991, and in November 2023 the word National was added to its name. Every name change passed through this building on paper."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "1948년 처음 문을 열 때 없었던 학과는?",
+    "o": [
+     "국어",
+     "수학",
+     "영어"
+    ],
+    "a": 2,
+    "en": {
+     "q": "Which department was not among the first ones in 1948?",
+     "o": [
+      "Korean",
+      "Mathematics",
+      "English"
+     ]
+    }
+   },
+   "en": {
+    "n": "The School That Raised Teachers",
+    "intro": "When it opened in 1948 as Kongju Teachers College, it had only three departments, Korean, mathematics and home economics, and borrowed another school's building. Walk the campus to see why so many teacher education buildings remain."
+   }
+  },
+  {
+   "id": "ginkgostars",
+   "icon": "🌟",
+   "n": "은행나무 아래에서 별까지",
+   "intro": "학교 나무는 은행나무, 꽃은 백목련이다. 봄에는 목련이, 가을에는 은행잎이 캠퍼스를 칠한다. 정문 골목에서 광장과 운동장을 지나 별 보는 돔까지 하루를 걸어 보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "길 건너 가게 골목에서 캠퍼스 여행이 시작된다. 백목련이 피면 새 학기가 실감 나고, 은행이 떨어지면 냄새 때문에 걸음이 빨라진다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "The campus trip starts at the shop alley across the road. When the white magnolias bloom the new semester feels real, and when the ginkgo nuts fall, the smell speeds up your steps."
+     }
+    },
+    {
+     "at": {
+      "near": "^신민주광장$"
+     },
+     "n": "신민주광장",
+     "t": "사람들이 모여 있으면 행사 날이다. 초여름 대동제 때면 이 일대가 학교에서 가장 시끄러운 곳이 된다.",
+     "en": {
+      "n": "New Democracy Plaza",
+      "t": "If people are gathering, it's an event day. During the early summer festival, this area becomes the loudest place on campus."
+     }
+    },
+    {
+     "at": {
+      "spot": "plaza"
+     },
+     "n": "잔디 광장",
+     "t": "점심 먹고 잠깐 눕기 좋은 너른 광장. 저녁엔 금강 쪽에서 바람이 불어와 과제 생각이 잠깐 사라진다.",
+     "en": {
+      "n": "Lawn Plaza",
+      "t": "A wide lawn good for a short lie down after lunch. In the evening a breeze comes off the Geumgang and assignments fade from mind for a moment."
+     }
+    },
+    {
+     "at": {
+      "spot": "star",
+      "poi": "^천문대$"
+     },
+     "n": "천문대",
+     "t": "과학교육관 옆 작은 돔. 맑은 밤이면 금강 위로 별이 잘 보인다. 생활관 창으로 별이 보이는 날은 일찍 자기 아깝다.",
+     "en": {
+      "n": "Observatory",
+      "t": "A small dome beside the science education halls. On clear nights the stars over the Geumgang are bright. When you can see stars from the dorm window, it feels a waste to sleep early."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "공주대의 학교 꽃은?",
+    "o": [
+     "진달래",
+     "백목련",
+     "무궁화"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What is Kongju National University's school flower?",
+     "o": [
+      "Azalea",
+      "White magnolia",
+      "Rose of Sharon"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Ginkgo Trees to the Stars",
+    "intro": "The school tree is the ginkgo and the school flower is the white magnolia. Magnolias paint the campus in spring, ginkgo leaves in autumn. Spend a day walking from the alley by the gate past the plazas to the stargazing dome."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "knungdoll",
+   "icon": "🧸",
+   "n": "크눙이 인형",
+   "d": "곰 마스코트 크눙이 인형. 이름은 공모전으로 지었고, 인형 크기와 표정도 학생과 교직원 설문으로 정했다.",
+   "at": {
+    "spot": "bear"
+   },
+   "en": {
+    "n": "Keunungi plush",
+    "d": "A plush of the bear mascot Keunungi. Its name came from a contest, and the plush's size and expression were picked by a survey of students and staff."
+   }
+  },
+  {
+   "id": "riverstone",
+   "icon": "🪨",
+   "n": "금강 조약돌",
+   "d": "곰나루 전설의 강에서 주운 둥근 돌.",
+   "at": {
+    "c": [
+     -395,
+     505
+    ]
+   },
+   "en": {
+    "n": "Geumgang pebble",
+    "d": "A round stone from the river of the Bear Ferry legend."
+   }
+  },
+  {
+   "id": "roofile",
+   "icon": "🏺",
+   "n": "백제 기와 모형",
+   "d": "박물관 기념품 코너에 있을 법한 백제 연꽃무늬 기와 모형.",
+   "at": {
+    "near": "^공주대학교 박물관$"
+   },
+   "en": {
+    "n": "Baekje roof tile replica",
+    "d": "A lotus pattern Baekje roof tile replica, the kind you'd find at a museum shop."
+   }
+  },
+  {
+   "id": "stonebear",
+   "icon": "🗿",
+   "n": "곰 석상 엽서",
+   "d": "강가 곰사당의 돌곰을 그린 엽서. 백제 곰 조각을 본떠 만든 석상이다.",
+   "at": {
+    "near": "^백제교육문화관$"
+   },
+   "en": {
+    "n": "Stone bear postcard",
+    "d": "A postcard of the stone bear at the riverside bear shrine, modeled on an ancient Baekje bear figure."
+   }
+  },
+  {
+   "id": "ginkgoleaf",
+   "icon": "🍂",
+   "n": "노란 은행잎",
+   "d": "학교 나무 은행나무의 잎. 열매는 줍지 말고 잎만 챙기자.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Yellow ginkgo leaf",
+    "d": "A leaf from the school tree. Take the leaf, leave the smelly nuts."
+   }
+  },
+  {
+   "id": "magnolia",
+   "icon": "🤍",
+   "n": "백목련 꽃잎",
+   "d": "학교 꽃 백목련 꽃잎. 꽃잎이 질 무렵이면 봄 학기도 한창이다.",
+   "at": {
+    "near": "^사범대학관,대학원$"
+   },
+   "en": {
+    "n": "White magnolia petal",
+    "d": "A petal of the school flower. By the time they fall, spring semester is in full swing."
+   }
+  },
+  {
+   "id": "chalk",
+   "icon": "🖍️",
+   "n": "모의 수업 분필",
+   "d": "사범대 모의 수업 연습에 쓰다 남은 분필. 반쯤 닳았다.",
+   "at": {
+    "near": "^교육정보관$"
+   },
+   "en": {
+    "n": "Mock lesson chalk",
+    "d": "Chalk left over from teaching practice. Half worn down."
+   }
+  },
+  {
+   "id": "starmap",
+   "icon": "🌌",
+   "n": "별자리 카드",
+   "d": "천문대에서 맑은 밤에 나눠 줄 것 같은 별자리 카드.",
+   "at": {
+    "spot": "star",
+    "poi": "^천문대$"
+   },
+   "en": {
+    "n": "Constellation card",
+    "d": "A star chart card, the kind you'd get at the observatory on a clear night."
+   }
+  },
+  {
+   "id": "baton",
+   "icon": "🏃",
+   "n": "체육대회 바통",
+   "d": "트랙을 몇 바퀴 돌았는지는 아무도 안 셌지만 바통은 끝까지 넘어갔다.",
+   "at": {
+    "spot": "field"
+   },
+   "en": {
+    "n": "Sports day baton",
+    "d": "Nobody counted how many laps were run, but the baton made it to the finish."
+   }
+  },
+  {
+   "id": "festivalband",
+   "icon": "🎟️",
+   "n": "대동제 손목띠",
+   "d": "초여름 대동제 날 받은 손목띠. 아직 손목에 자국이 남았다.",
+   "at": {
+    "near": "^신민주광장$"
+   },
+   "en": {
+    "n": "Festival wristband",
+    "d": "A wristband from the early summer festival. The mark is still on your wrist."
+   }
+  },
+  {
+   "id": "blanket",
+   "icon": "🛏️",
+   "n": "별 보는 밤 담요",
+   "d": "생활관 창가에서 별 보다 잠든 누군가의 담요.",
+   "at": {
+    "near": "^드림하우스 학생생활관$"
+   },
+   "en": {
+    "n": "Stargazing blanket",
+    "d": "Left by someone who fell asleep watching stars from a dorm window."
+   }
+  }
+ ]
+}
