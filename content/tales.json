@@ -232,6 +232,80 @@
     "n": "From Ginkgo Trees to the Stars",
     "intro": "The school tree is the ginkgo and the school flower is the white magnolia. Magnolias paint the campus in spring, ginkgo leaves in autumn. Spend a day walking from the alley by the gate past the plazas to the stargazing dome."
    }
+  },
+  {
+   "id": "museum_labels",
+   "icon": "🏺",
+   "n": "누구나 읽는 박물관",
+   "intro": "가상의 박물관 서포터즈가 처음 오는 방문객도 쉽게 읽을 수 있는 전시 카드를 만들고 있다. 실제 학교 박물관의 교육 활동을 바탕으로 한 창작 이야기다. 건물 밖에서 모든 단계를 완료할 수 있다.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^공주대학교 박물관$"
+     },
+     "n": "대학 박물관",
+     "t": "학교 역사박물관은 지역 문화유산을 조사하고 전시하며 교육 활동도 한다. 가상의 서포터즈가 첫 번째 카드에 유물의 이름과 쓰임을 쉬운 말로 정리했다.",
+     "en": {
+      "n": "University Museum",
+      "t": "The university history museum researches and exhibits local heritage and offers educational activities. In this fictional project, the volunteer drafts a first label with an object's name and purpose in plain language."
+     }
+    },
+    {
+     "at": {
+      "near": "^산학연구관$"
+     },
+     "n": "산학연구관",
+     "t": "실제 청파도자실이 있는 건물이다. 게임 속 카드에는 도자기 모형의 형태를 글로 설명한다. 색이나 사진만으로 정보를 전달하지 않기로 했다.",
+     "en": {
+      "n": "Industry-Academia Research Hall",
+      "t": "The real building houses the Cheongpa ceramics gallery. The fictional label describes the shape of a replica in words so the information does not depend on color or photographs."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "실제 대학역사관이 있는 건물이다. 가상의 전시 카드에 역사적 사실과 창작 장면을 구분하는 표지를 넣었다. 출처도 함께 적었다.",
+     "en": {
+      "n": "Administration Building",
+      "t": "The real building houses the university history gallery. In the fictional exhibition label, you separate documented history from invented scenes and add a source."
+     }
+    },
+    {
+     "at": {
+      "near": "^중앙도서관$"
+     },
+     "n": "중앙도서관",
+     "t": "가상의 카드 네 장을 짧고 쉬운 문장으로 다시 읽어 보았다. 누구든 자기 속도로 읽고 질문할 수 있도록 최종 안내 카드를 완성했다.",
+     "en": {
+      "n": "Central Library",
+      "t": "You review the four fictional labels in short, clear sentences and finish a visitor card that anyone can read and ask questions about at their own pace."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "전시 카드가 더 많은 방문객에게 도움이 되려면 어떻게 해야 할까요?",
+    "o": [
+     "사진과 색에만 의존한다",
+     "쉬운 문장으로 설명하고 사실과 창작을 구분한다",
+     "어려운 용어만 사용한다"
+    ],
+    "a": 1,
+    "en": {
+     "q": "How can an exhibition label help more visitors?",
+     "o": [
+      "Rely only on pictures and color",
+      "Use plain language and distinguish facts from fiction",
+      "Use only technical terms"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Museum Everyone Can Read",
+    "intro": "A fictional museum volunteer group is preparing labels that first-time visitors can understand. This story is inspired by the real university museum's educational work. All stops can be completed outdoors."
+   }
   }
  ],
  "finds": [
@@ -403,6 +477,21 @@
     "h": "The dormitory named after dreams"
    },
    "h": "꿈이라는 이름을 단 생활관"
+  },
+  {
+   "id": "museum_label_card",
+   "icon": "🗂️",
+   "n": "쉬운 전시 안내 카드",
+   "d": "게임 속 서포터즈가 만든 가상의 안내 카드. 쉬운 글, 출처와 창작 표시가 들어 있다. 실제 유물이나 공식 안내문은 아니다.",
+   "at": {
+    "near": "^산학연구관$"
+   },
+   "h": "도자기 전시실이 있는 연구관 근처",
+   "en": {
+    "n": "Plain-language exhibition card",
+    "d": "A fictional visitor card made by the game's volunteers, with plain wording, sources and fiction labels. Not a real artifact or official handout.",
+    "h": "Near the research hall housing the ceramics gallery"
+   }
   }
  ],
  "folks": [
@@ -564,6 +653,39 @@
     "정문에서 여기까지 왔으면 오늘 하루는 성공이야. 끝이 별이잖아.",
     "가을에 다시 와. 은행잎 진 길 위로 별이 쏟아지는 날이 있어."
    ]
+  },
+  {
+   "id": "museum_volunteer",
+   "icon": "📚",
+   "n": "전시 카드 만드는 학생",
+   "role": "가상의 박물관 서포터즈",
+   "at": {
+    "near": "^공주대학교 박물관$"
+   },
+   "trail": "museum_labels",
+   "find": "museum_label_card",
+   "lines": [
+    "처음 보는 유물도 한 문장으로 소개할 수 있으면 좋겠어요.",
+    "전시 카드에 사진이 없어도 이해할 수 있게 글을 넣고 있어요.",
+    "건물에 들어갈 필요는 없어요. 산책하면서 카드 초안을 완성해 봐요."
+   ],
+   "after": [
+    "출처와 창작 부분을 구분하니 설명하기도 쉬워졌어요.",
+    "다음 방문객도 자기 속도로 이야기를 즐길 수 있겠네요."
+   ],
+   "en": {
+    "n": "Student label designer",
+    "role": "Fictional museum volunteer",
+    "lines": [
+     "I'd like even an unfamiliar object to have a clear one-sentence introduction.",
+     "I'm adding descriptions that make sense without a picture.",
+     "No need to enter any buildings. Let's finish the draft on a walk."
+    ],
+    "after": [
+     "Separating sources from fiction made the labels easier to explain.",
+     "The next visitor can enjoy the story at their own pace."
+    ]
+   }
   }
  ]
 }
