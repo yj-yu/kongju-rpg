@@ -382,5 +382,142 @@
     "d": "Left by someone who fell asleep watching stars from a dorm window."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "bearpat",
+   "icon": "🐻",
+   "n": "곰 동상 쓰다듬는 새내기",
+   "role": "시험 전날마다 곰 동상을 찾는 1학년",
+   "at": {
+    "spot": "bear",
+    "poi": "^곰 동상$"
+   },
+   "trail": "gomnaru",
+   "find": "knungdoll",
+   "lines": [
+    "시험 전날이라 곰 한 번 쓰다듬으러 왔어요. 효과는 내일 알려 드릴게요.",
+    "공주 옛 이름 웅진이 곰나루라는 뜻이래요. 마스코트가 곰인 데는 이유가 있더라고요.",
+    "크눙이 인형은 크기랑 표정까지 설문으로 정했대요. 저도 투표할 걸 그랬어요.",
+    "곰나루 전설이 궁금하면 금강 둑까지 따라가 보세요."
+   ],
+   "en": {
+    "n": "Bear-patting freshman",
+    "role": "A first-year who visits the bear statue before every exam",
+    "lines": [
+     "Exam tomorrow, so I came to pat the bear. I'll tell you tomorrow if it works.",
+     "Gongju's old name, Ungjin, means Bear Ferry. There's a reason the mascot is a bear.",
+     "Even Knungi's plush size and expression were picked by survey. I wish I'd voted.",
+     "If you want the Bear Ferry legend, follow it to the Geumgang riverbank."
+    ]
+   }
+  },
+  {
+   "id": "examprep",
+   "icon": "📖",
+   "n": "임용 준비 4학년",
+   "role": "열람실 창가 자리를 지키는 사범대 선배",
+   "at": {
+    "near": "^중앙도서관$"
+   },
+   "trail": "teachers",
+   "lines": [
+    "임용 철이라 열람실이 엄청 조용해. 책장 넘기는 소리도 조심하게 돼.",
+    "학교 처음 열었을 땐 학과가 국어, 수학, 가정 셋뿐이었대. 건물도 남의 학교랑 나눠 썼고.",
+    "지금은 과학교육관만 제1, 제2 두 개야. 사범대에서 시작한 학교라 그래.",
+    "머리 식힐 겸 사범대 건물들 한 바퀴 돌아 봐. 나도 이따 갈 거야."
+   ],
+   "en": {
+    "n": "Teacher exam senior",
+    "role": "A college of education senior guarding a window seat",
+    "lines": [
+     "It's teacher exam season, so the reading room is dead quiet. You even turn pages carefully.",
+     "When the school opened, there were only three departments: Korean, math and home economics. It even shared a building with another school.",
+     "Now there are two science education buildings alone. That's what starting as a teachers' college does.",
+     "Take a lap around the education buildings to clear your head. I'll go later too."
+    ]
+   }
+  },
+  {
+   "id": "riverwalker",
+   "icon": "🌊",
+   "n": "금강 둑 산책 주민",
+   "role": "저녁마다 강둑을 걷는 공주 토박이",
+   "at": {
+    "c": [
+     -400,
+     515
+    ]
+   },
+   "find": "riverstone",
+   "lines": [
+    "이 동네서 평생 살았어요. 저녁엔 금강 둑을 걸어요.",
+    "강 건너 공산성이랑 송산리 고분군이 백제 웅진 때 유적이에요. 세계유산이죠.",
+    "곰나루 이야기 들어 봤어요? 강가에서 아이들 부르던 곰 이야기는 들을 때마다 짠해요.",
+    "강가 조약돌이 둥글둥글하니 예뻐요. 하나 챙겨 가요."
+   ],
+   "en": {
+    "n": "Riverbank walker",
+    "role": "A lifelong Gongju local who walks the Geumgang bank each evening",
+    "lines": [
+     "I've lived here all my life. In the evening I walk along the Geumgang.",
+     "Across the river, Gongsanseong and the Songsan-ri tombs are relics of Baekje's Ungjin era. World Heritage sites.",
+     "Have you heard the Bear Ferry story? The bear calling to her children by the river gets me every time.",
+     "The river pebbles are round and pretty. Take one with you."
+    ]
+   }
+  },
+  {
+   "id": "festcrew",
+   "icon": "🎪",
+   "n": "대동제 준비단 학생",
+   "role": "부스 배치도를 들고 광장을 뛰어다니는 2학년",
+   "at": {
+    "near": "^신민주광장$"
+   },
+   "find": "festivalband",
+   "lines": [
+    "초여름 대동제 땐 여기가 학교에서 제일 시끄러운 곳이에요.",
+    "부스 자리 짜느라 광장을 몇 바퀴 돌았는지 모르겠어요. 만보기가 놀랐을 거예요.",
+    "손목띠 하나 떨어뜨렸는데 주우면 그냥 가지세요. 내년에 또 나눠 드릴게요."
+   ],
+   "en": {
+    "n": "Festival crew student",
+    "role": "A sophomore running around the plaza with a booth map",
+    "lines": [
+     "During the early-summer festival, this is the loudest spot on campus.",
+     "I've lost count of how many laps I've done planning booth spots. My step counter must be shocked.",
+     "I dropped a wristband. If you find it, keep it. We'll hand out more next year."
+    ]
+   }
+  },
+  {
+   "id": "stargazer",
+   "icon": "🔭",
+   "n": "천문대 앞 별 보는 선배",
+   "role": "맑은 밤이면 돔 앞에 앉아 있는 3학년",
+   "at": {
+    "spot": "star",
+    "poi": "^천문대$"
+   },
+   "trail": "ginkgostars",
+   "find": "starmap",
+   "lines": [
+    "맑은 밤이면 금강 위로 별이 잘 보여. 오늘은 구름이 좀 있네.",
+    "봄엔 백목련, 가을엔 은행잎. 낮엔 나무가 캠퍼스를 칠하고 밤엔 별이 맡아.",
+    "정문에서 여기까지 하루 코스로 걸어 봐. 끝이 별이면 괜찮은 하루잖아.",
+    "별자리 카드 한 장 흘렸는데, 찾으면 너 가져."
+   ],
+   "en": {
+    "n": "Stargazing senior",
+    "role": "A junior who sits by the observatory dome on clear nights",
+    "lines": [
+     "On clear nights the stars show up well over the Geumgang. A few clouds tonight, though.",
+     "White magnolias in spring, ginkgo leaves in fall. Trees paint the campus by day, stars take over at night.",
+     "Walk the day course from the main gate to here. A day that ends in stars is a good day.",
+     "I dropped a constellation card. If you find it, it's yours."
+    ]
+   }
+  }
  ]
 }
