@@ -272,7 +272,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "arch", "at": [-240, -120], "name": ["공주대학교 정문", "KNU Main Gate"], "plate": ["국립공주대학교", "KONGJU NATIONAL UNIVERSITY"], "about": ["공주대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "KNU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [-240, -120], "name": ["공주대학교 정문", "KNU Main Gate"], "plate": ["국립공주대학교", "KONGJU NATIONAL UNIVERSITY"], "about": ["신관캠퍼스 입구는 따로 문을 세우지 않았어요. 차단기와 작은 부스, 길가의 흰 화분이 맞아 줘요.", "The Singwan campus entrance has no gate frame. A barrier booth and white flower planters along the road greet you."], "w": 8, "parts": [{"t": "box", "s": [6, 1.4, 1], "p": [-10, 0.7, 1], "c": "#c9c4b8", "r": [0, 0, 0]}, {"t": "plate", "s": [4.800000000000001, 0.588], "p": [-10, 0.77, 1.52], "bg": "#c9c4b8", "fg": "#21406e", "ry": 0}, {"t": "box", "s": [1, 2.2, 1], "p": [0, 1.1, 3], "c": "#ecebe6"}, {"t": "box", "s": [0.25, 1.1, 0.25], "p": [0.8, 0.55, 3], "c": "#e3b21c"}, {"t": "box", "s": [4, 0.1, 0.1], "p": [2.8, 1.0, 3], "c": "#e3b21c"}, {"t": "cyl", "s": [0.5, 0.35, 0.6, 10], "p": [6, 0.3, -3], "c": "#f2f2ee", "rep": [4, 0, 0, -4]}, {"t": "ball", "s": [0.45, 1], "p": [6, 0.8, -3], "c": "#e9a23b", "rep": [4, 0, 0, -4], "k": [1, 0.6, 1]}]},
  {"id": "bear", "kind": "animal", "at": [-231, -148.1], "name": ["곰 동상", "Bear Statue"], "about": ["공주의 곰나루 전설과 상징물 크눙이를 떠올리게 하는 곰 동상이에요.", "A bear statue that recalls Gongju's Gomnaru legend and the mascot Kneungi."], "animal": {"kind": "bear"}, "bronze": "#6b5233", "size": 2.8}
 ];
 
