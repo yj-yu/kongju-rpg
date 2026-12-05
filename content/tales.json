@@ -306,6 +306,83 @@
     "n": "A Museum Everyone Can Read",
     "intro": "A fictional museum volunteer group is preparing labels that first-time visitors can understand. This story is inspired by the real university museum's educational work. All stops can be completed outdoors."
    }
+  },
+  {
+   "id": "muryeong1971",
+   "icon": "🏺",
+   "n": "1971년 여름, 비 오던 밤의 무덤",
+   "intro": "1971년 7월, 강 건너 송산리 고분군에서 배수로를 파던 삽 끝에 벽돌이 걸렸다. 백제 웅진의 도시에 있는 대학답게, 그 여름 이야기를 캠퍼스에서 따라가 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^공주학연구소$"
+     },
+     "n": "공주학연구소",
+     "t": "공주라는 도시 자체를 공부하는 연구소. 2012년 공주시와 손잡고 공주학 연구를 키우기로 했다. 무령왕릉도 이 도시 공부의 큰 장이다.",
+     "en": {
+      "n": "Gongju Studies Institute",
+      "t": "An institute that studies the city of Gongju itself. In 2012 it teamed up with the city to grow Gongju studies, and the tomb of King Muryeong is a big chapter of that work."
+     }
+    },
+    {
+     "at": {
+      "c": [
+       -395,
+       505
+      ]
+     },
+     "n": "금강",
+     "t": "강 건너가 웅진 시절 백제의 중심이다. 1971년 7월 5일, 송산리 6호분 둘레에 배수로를 파던 삽이 단단한 벽돌에 부딪혔다.",
+     "en": {
+      "n": "Geumgang River",
+      "t": "Across the river was the heart of Baekje in its Ungjin days. On July 5, 1971, a shovel digging a drainage ditch around Songsan-ri Tomb No. 6 hit hard brick."
+     }
+    },
+    {
+     "at": {
+      "near": "^공주대학교 박물관$"
+     },
+     "n": "대학 박물관",
+     "t": "무덤 문을 열자 1,400여 년 갇혀 있던 찬 공기가 흰 김처럼 새어 나왔다. 나온 유물은 4,600여 점. 발굴을 하룻밤 만에 서두른 것은 지금도 아쉬운 대목으로 꼽힌다.",
+     "en": {
+      "n": "University Museum",
+      "t": "When the tomb door opened, cold air sealed in for some 1,400 years seeped out like white steam. About 4,600 artifacts came out. Rushing the dig in a single night is still counted as a regret."
+     }
+    },
+    {
+     "at": {
+      "near": "^자료도서관$"
+     },
+     "n": "자료도서관",
+     "t": "무덤에서 나온 지석 두 장에 주인이 백제 25대 무령왕이라고 적혀 있었다. 523년 5월에 세상을 떠나 525년 8월에 묻혔다는 날짜까지. 이름표가 붙은 무덤이었다.",
+     "en": {
+      "n": "Archive Library",
+      "t": "Two epitaph stones from the tomb named its owner as King Muryeong, 25th ruler of Baekje, right down to dates: died in May 523, laid to rest in August 525. A tomb that came with a name tag."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "무령왕릉이 발견된 해는?",
+    "o": [
+     "1971년",
+     "1945년",
+     "2015년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "In what year was the tomb of King Muryeong found?",
+     "o": [
+      "1971",
+      "1945",
+      "2015"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Rainy Night in the Summer of 1971",
+    "intro": "In July 1971, at the Songsan-ri tombs across the river, a shovel digging a drainage ditch struck brick. At a university in Baekje's old capital, follow that summer's story across campus."
+   }
   }
  ],
  "finds": [
@@ -491,6 +568,36 @@
     "n": "Plain-language exhibition card",
     "d": "A fictional visitor card made by the game's volunteers, with plain wording, sources and fiction labels. Not a real artifact or official handout.",
     "h": "Near the research hall housing the ceramics gallery"
+   }
+  },
+  {
+   "id": "epitaph",
+   "icon": "🪨",
+   "n": "지석 탁본 카드",
+   "d": "무령왕의 이름과 날짜가 새겨진 돌을 종이에 떠낸 카드. 손가락으로 글자를 따라 읽어 본다.",
+   "h": "오래된 자료를 모아 둔 도서관",
+   "at": {
+    "near": "^자료도서관$"
+   },
+   "en": {
+    "n": "Epitaph rubbing card",
+    "d": "A paper rubbing of the stone carved with King Muryeong's name and dates. You trace the letters with a finger.",
+    "h": "The library that keeps old records"
+   }
+  },
+  {
+   "id": "gongjunote",
+   "icon": "📓",
+   "n": "공주학 답사 노트",
+   "d": "강 건너 고분군 답사 길을 적어 둔 손때 묻은 노트. 장마철엔 우산 챙기라는 메모가 있다.",
+   "h": "도시 공주를 공부하는 연구소 앞",
+   "at": {
+    "near": "^공주학연구소$"
+   },
+   "en": {
+    "n": "Gongju studies field notebook",
+    "d": "A well-thumbed notebook mapping a field trip to the tombs across the river. A note says bring an umbrella in monsoon season.",
+    "h": "Outside the institute that studies the city of Gongju"
    }
   }
  ],
@@ -684,6 +791,39 @@
     "after": [
      "Separating sources from fiction made the labels easier to explain.",
      "The next visitor can enjoy the story at their own pace."
+    ]
+   }
+  },
+  {
+   "id": "rainnight",
+   "icon": "☔",
+   "n": "공주학연구소 앞 답사 대학원생",
+   "role": "비 오는 날마다 1971년 발굴 이야기를 꺼내는 사학 대학원생",
+   "at": {
+    "near": "^공주학연구소$"
+   },
+   "trail": "muryeong1971",
+   "find": "gongjunote",
+   "lines": [
+    "1971년 7월 5일이었대요. 배수로 파던 삽에 벽돌이 걸린 날이요.",
+    "다음 날 입구가 드러났는데 큰비 때문에 하룻밤 미뤘다가 열었대요. 문 열자 흰 김이 새어 나왔고요.",
+    "제 답사 노트 어디 갔지? 비 오는 날 우산 챙기라고 적어 둔 그 노트요."
+   ],
+   "after": [
+    "강 건너까지 다 걸으셨네요. 비 오는 날 가면 1971년 그 여름 기분이 좀 나요.",
+    "하룻밤에 끝낸 발굴이 아쉽다는 말, 저희 같은 사람들은 아직도 해요."
+   ],
+   "en": {
+    "n": "Field-trip grad student at the Gongju Studies Institute",
+    "role": "A history grad student who brings up the 1971 dig every rainy day",
+    "lines": [
+     "It was July 5, 1971. The day a shovel digging a drainage ditch hit brick.",
+     "The entrance showed up the next day, but heavy rain pushed the opening back a night. When they opened it, white steam seeped out.",
+     "Where did my field notebook go? The one where I wrote to bring an umbrella on rainy days."
+    ],
+    "after": [
+     "You walked all the way across the river. Go on a rainy day and you get a little of that 1971 summer.",
+     "People like us still say it's a shame the dig was finished in one night."
     ]
    }
   }
