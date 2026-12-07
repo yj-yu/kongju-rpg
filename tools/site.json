@@ -45,8 +45,17 @@
    "연구|실험|센터|온실|institute|lab"
   ]
  ],
- "overrides": {},
+ "overrides": {
+  "중앙도서관": {
+   "fl": 6,
+   "h": 24
+  }
+ },
  "overrides_osm": {
+  "553421010": {
+   "fl": 3,
+   "h": 12.6
+  },
   "558663872": {
    "n": "세종한민족교육문화센터",
    "en": "Sejong Korean Education and Culture Center",

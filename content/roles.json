@@ -281,6 +281,65 @@
      "spot": "bear"
     }
    ]
+  },
+  {
+   "id": "open_science_crew",
+   "icon": "🔭",
+   "n": "오픈 사이언스 예비교사팀",
+   "d": "가상의 과학 체험 행사 준비일. 어린 방문객도 이해할 수 있는 설명을 만들어 보자.",
+   "color": "#286b78",
+   "xp": 180,
+   "en": {
+    "n": "Open Science Teaching Crew",
+    "d": "A fictional science outreach preparation day. Make explanations that younger visitors can understand."
+   },
+   "steps": [
+    {
+     "b": "중앙도서관",
+     "t": "중앙도서관에서 설명 카드 준비(E)",
+     "say": "과학 용어 세 개를 일상말로 바꿨다. 설명은 짧게, 질문은 길게!",
+     "en": {
+      "t": "Prepare explanation cards at the Central Library (E)",
+      "say": "You translate three science terms into everyday language. Short explanations, big questions!"
+     }
+    },
+    {
+     "b": "제1과학교육관",
+     "t": "제1과학교육관에서 모의 수업 준비(E)",
+     "say": "그림 카드로 생물의 관찰 순서를 정리한다. 실제 실험은 하지 않는다.",
+     "en": {
+      "t": "Prepare a mock lesson at Science Education Hall 1 (E)",
+      "say": "You arrange picture cards for a biology observation. No real experiment is performed."
+     }
+    },
+    {
+     "b": "제2과학교육관",
+     "t": "제2과학교육관에서 관측 자료 읽기(E)",
+     "say": "하늘 그림에 관찰 방향을 표시했다. 정답을 말하기보다 이유를 물어보기로 했다.",
+     "en": {
+      "t": "Read observation cards at Science Education Hall 2 (E)",
+      "say": "You mark viewing directions on a sky diagram and decide to ask why instead of giving the answer."
+     }
+    },
+    {
+     "b": "자연과학관",
+     "t": "자연과학관에서 모의 기상 전시 점검(E)",
+     "say": "날씨 그림을 보고 친구가 바람과 구름의 관계를 설명한다. 내 설명보다 쉽다!",
+     "en": {
+      "t": "Review a mock weather exhibit at Natural Sciences Hall (E)",
+      "say": "A friend explains wind and clouds using weather pictures. Their explanation is simpler than yours!"
+     }
+    },
+    {
+     "spot": "plaza",
+     "t": "잔디 광장에서 체험 부스 리허설",
+     "say": "팀원들과 그림 카드 퀴즈를 마쳤다. 오늘의 최고 질문은 '왜요?'였다.",
+     "en": {
+      "t": "Rehearse the outreach booth on the lawn",
+      "say": "You finish the picture-card quiz with your team. Today's best question was 'Why?'"
+     }
+    }
+   ]
   }
  ]
 }
