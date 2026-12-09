@@ -51,3 +51,7 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 RIG-004 — 승차 관절 회전 누적 수정
+- 경상국립대 검증판 `c94cc136dadbbae86c377387cab8d73f8548bba9` (PC/mobile QA 48249756866, Pages 48249757250 success)의 캐릭터/회귀/QA 네 파일만 이식. 기준 main `ed7223364bf8bad04c1d925c85191ca397ba735e`, 열린 PR 0, 마지막 정상 Pages 47764992313. 기존 253개 관련 의존 경로 blob 동일 확인.
+- 공주대 실제 남녀 GLB 및 Three mixer 격리 V8 검사: 이전 repeat 0 UpperLegL quaternion drift 0.5366223274177674 재현, 수정 7200 단언 통과. 세 JS 구문 통과. 학교별 주차/지도/콘텐츠/저장/차량/멀티 규격 유지. 신규 자체 브라우저와 Pages 확인 필요. 직접 공개 화면, 실기기 FPS 및 실서버 멀티 미검증.
