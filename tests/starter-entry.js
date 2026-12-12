@@ -1,5 +1,30 @@
 // Real input regression: keyboard E and mobile action button on the actual map.
 const assert=require("node:assert/strict");
+// Some campuses spawn outside the first story radius. Approach that actual
+// objective using the same test positioning as the starter door below.
+function approachFreshGate(){
+ const K=window.__g,P=K.player,S=K.role.state;
+ if(S.role!=="fresh")throw Error("Fresh role not selected");
+ if(S.step===1)return {alreadyArrived:true};
+ const t=K.role.target(),gate=K.spots?.gate;
+ if(S.step!==0||!gate||!t||t.x!==gate.c[0]||t.z!==gate.c[1]||!(t.r>0))throw Error("Fresh gate objective unavailable");
+ const distance=Math.hypot(P.pos.x-t.x,P.pos.z-t.z);
+ if(distance<t.r)return {distance,moved:false};
+ // Pick an unblocked point strictly within the actual gate radius, outside
+ // other landmark radii, so their stories cannot mask the first gate card.
+ const candidates=[[t.x,t.z]];
+ for(let d=4;d<t.r;d+=4)for(let i=0;i<16;i++){
+  const a=i*Math.PI/8;candidates.push([t.x+d*Math.cos(a),t.z+d*Math.sin(a)]);
+ }
+ for(const [x,z] of candidates){
+  if(Object.values(K.spots).some(s=>s!==gate&&Math.hypot(x-s.c[0],z-s.c[1])<(s.r||18)))continue;
+  if(P.blocked(x,z)||K.vehicles.occupiedAt(x,z))continue;
+  const y=K.walkHeightAt(x,z);if(!Number.isFinite(y))continue;
+  P.pos.set(x,y,z);
+  return {distance,moved:true,arrivalDistance:Math.hypot(x-t.x,z-t.z)};
+ }
+ throw Error("No safe approach to fresh gate objective");
+}
 module.exports=async({browser,base,out})=>{
  const failures=[];
  for(const mobile of [false,true]){
@@ -9,11 +34,13 @@ module.exports=async({browser,base,out})=>{
   try{
    await page.goto(base+"index.html?gfx=low&server=off&weather=off");
    await page.waitForFunction(()=>window.__g?.vehicles?.starter&&window.__g?.player&&window.__g?.role&&!document.getElementById("hud").hidden,null,{timeout:120000});
-   // The fresh role starts inside the gate objective (roles.json).
-   // Software rendering can delay its automatic arrival beyond fixed sleeps.
-   // Wait for that actual story card, then acknowledge it through its UI.
+   // Select the fresh role, approach its real first objective if necessary,
+   // then wait for the actual story and acknowledge it through its UI.
    stage="role selection";
    await page.evaluate(()=>window.__g.role.setRole("fresh"));
+   stage="approach fresh gate";
+   const gateApproach=await page.evaluate(approachFreshGate);
+   console.log("fresh gate approach",mobile?"mobile":"desktop",JSON.stringify(gateApproach));
    stage="onboarding story acknowledgement";
    await page.waitForFunction(()=>{
     const K=window.__g,card=document.getElementById("card");
